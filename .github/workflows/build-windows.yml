@@ -52,7 +52,7 @@ jobs:
 
       - name: Build WhittyGrr native DLL
         shell: pwsh
-        run: cmake --build build --config Release --target WhittyGrrNative --parallel 2
+        run: cmake --build build --config Release --target WhittyGrr --parallel 2
 
       - name: Verify distribution files
         shell: pwsh
